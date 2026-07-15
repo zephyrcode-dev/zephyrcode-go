@@ -2,7 +2,7 @@
 
 <div align="center">
 
-**Official Go SDK for [ZephyrCode](https://zephyrcode.space-z.ai) — the AI coding agent platform**
+**Official Go SDK for [ZephyrCode](https://zephyrcode.ai.studio) — the AI coding agent platform**
 
 [![Go 1.21+](https://img.shields.io/badge/go-1.21+-00ADD8.svg)](https://golang.org/)
 [![License: UNLICENSED](https://img.shields.io/badge/license-UNLICENSED-red.svg)](LICENSE)
